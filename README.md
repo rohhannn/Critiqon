@@ -1,8 +1,46 @@
 # Critiqon
 
-Critiqon is an AI-powered career preparation platform with resume analysis, ATS scoring, job matching, tailored cover letters, interview preparation, interview history and premium career reports.
+**AI-powered career preparation platform**
 
-## Local development
+Critiqon is an AI-powered career preparation platform that helps users improve their resumes, optimize ATS scores, discover relevant job opportunities, generate tailored cover letters, and prepare for interviews.
+
+## Live Demo
+
+🌐 **Website:** https://critiqon.com/
+
+## Screenshots
+
+### Dashboard
+![Critiqon Dashboard](screenshots/dashboard.webp)
+
+### AI Resume Analysis
+![AI Resume Analysis](screenshots/resume-analysis.webp)
+
+### Pricing Plans
+![Critiqon Pricing Plans](screenshots/pricing-plans.webp)
+
+### Sign In
+![Critiqon Sign In](screenshots/sign-in.webp)
+
+## Features
+
+- AI-powered resume analysis
+- ATS readiness scoring
+- Resume feedback and improvement suggestions
+- AI-based job matching
+- Tailored cover letter generation
+- AI interview preparation
+- Interview history
+- Career reports
+- Free and paid subscription plans
+
+## Technology Stack
+
+- **Frontend:** TypeScript, CSS, JavaScript
+- **Backend:** Python
+- **Other:** HTML, Docker
+
+## Local Development
 
 ### Backend
 
@@ -14,12 +52,13 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
 
-Backend: `http://127.0.0.1:8000`
-API docs: `http://127.0.0.1:8000/docs`
+Backend: http://127.0.0.1:8000
+
+API Documentation: http://127.0.0.1:8000/docs
 
 ### Frontend
 
-In a second terminal:
+Open a second terminal:
 
 ```bash
 cd frontend
@@ -27,28 +66,8 @@ npm install
 npm run dev
 ```
 
-Frontend: `http://localhost:5173`
+Frontend: http://localhost:5173
 
-## Environment
+## License
 
-Copy `backend/.env.example` to `backend/.env` and `frontend/.env.example` to `frontend/.env`. Never commit either `.env` file.
-
-Required production integrations:
-
-- PostgreSQL
-- OpenAI
-- Google Identity Services
-- Razorpay
-- Resend
-
-## Plans
-
-- **Free:** resume upload and resume analysis
-- **Pro:** job matching, cover letters, interview preparation and history
-- **Premium:** Pro features plus career reports and higher interview limits
-
-The backend is the source of truth for plan access. Never rely on frontend plan checks for security.
-
-## Production
-
-Build the frontend with `npm run build` and run FastAPI behind HTTPS/reverse proxy. Configure Razorpay's public webhook at `/payments/webhook` and use live credentials only after the complete test-mode flow succeeds.
+See the [LICENSE](LICENSE) file for details.
