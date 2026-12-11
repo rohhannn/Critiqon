@@ -11,16 +11,28 @@ Critiqon is an AI-powered career preparation platform that helps users improve t
 ## Screenshots
 
 ### Dashboard
-![Critiqon Dashboard](screenshots/dashboard.webp)
+![Critiqon Dashboard](DashBoard.jpg)
 
 ### AI Resume Analysis
-![AI Resume Analysis](screenshots/resume-analysis.webp)
+![AI Resume Analysis](ResumeAnalysis.jpg)
 
 ### Pricing Plans
-![Critiqon Pricing Plans](screenshots/pricing-plans.webp)
+![Critiqon Pricing Plans](Plans.jpg)
 
 ### Sign In
-![Critiqon Sign In](screenshots/sign-in.webp)
+![Critiqon Sign In](SIGNIN_PAGE.jpg)
+
+### Features
+![Features](Features.png)
+
+### Google Search
+![Google Search](GoogleSearch.jpg)
+
+### Home Page
+![Home Page](Home_Page.jpg)
+
+### Payment Page
+![Payment Page](Payment_Page.jpg)
 
 ## Features
 
