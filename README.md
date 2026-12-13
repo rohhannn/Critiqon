@@ -1,4 +1,5 @@
 # Critiqon
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **AI-powered career preparation platform**
@@ -53,7 +54,6 @@ Critiqon is an AI-powered career preparation platform that helps users improve t
 - **Backend:** Python
 - **Other:** HTML, Docker
 
-## Local Development
 ## Getting Started
 
 ### Prerequisites
@@ -67,38 +67,49 @@ Make sure you have installed:
 
 ### 1. Clone the Repository
 
+```bash
 git clone https://github.com/rohhannn/Critiqon.git
-
 cd Critiqon
+```
 
 ### 2. Backend Setup
 
+```bash
 cd backend
-
 python3 -m venv venv
+```
 
-# macOS / Linux
+Activate the virtual environment:
+
+**macOS / Linux**
+```bash
 source venv/bin/activate
+```
 
-# Windows
-# venv\Scripts\activate
+**Windows**
+```bash
+venv\Scripts\activate
+```
 
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
+```
 
 ### 3. Configure Environment Variables
 
-Create your own local environment configuration
-using the environment variables required by the project.
+Configure the environment variables required by the backend and frontend.
 
-You will need to provide your own API credentials
-and service configuration.
+You must provide your own API keys and credentials for the external services used by Critiqon.
 
-Never commit API keys, passwords, tokens, or other
-sensitive credentials to GitHub.
+Never upload API keys, passwords, tokens, or other sensitive credentials to GitHub.
 
 ### 4. Start the Backend
 
+```bash
 uvicorn app.main:app --reload
+```
 
 Backend: http://127.0.0.1:8000
 
@@ -106,19 +117,19 @@ API Documentation: http://127.0.0.1:8000/docs
 
 ### 5. Start the Frontend
 
-Open a second terminal:
+Open a second terminal from the project root:
 
+```bash
 cd frontend
-
 npm install
-
 npm run dev
+```
 
 Frontend: http://localhost:5173
 
 ## Contributing
 
-Contributions, suggestions, and bug reports are welcome.
+Contributions, suggestions, and bug reports are welcome!
 
 If you would like to contribute:
 
@@ -130,33 +141,5 @@ If you would like to contribute:
 ## License
 
 This project is licensed under the MIT License.
-See the [LICENSE](LICENSE) file for details.
-### Backend
-
-```bash
-cd backend
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-uvicorn app.main:app --reload
-```
-
-Backend: http://127.0.0.1:8000
-
-API Documentation: http://127.0.0.1:8000/docs
-
-### Frontend
-
-Open a second terminal:
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Frontend: http://localhost:5173
-
-## License
 
 See the [LICENSE](LICENSE) file for details.
